@@ -33,10 +33,4 @@ Abrir el puerto 5173.
 Instalar con `pip install -r requirements.txt` y usar "Ejecutar todo".
 
 ## Uso de IA
-Usé Claude como ayudante: revisó mis notebooks, detectó errores y propuso código para la limpieza, el análisis, el backend y el tablero.
-
-Algunos de los prompts usados:
-- "tengo que realizar lo que se me pide en la PPT, con los siguientes archivos CSV, llevo avanzado algo"
-- "Ayúdame a aplicar tus correcciones paso a paso porfavor, soy principiante"
-- "Así quedo, revisar por favor"
-- "tengamos como ejemplo este que hizo el profesor"
+Usé Claude como ayuda en el proyecto: para detectar errores; como apoyo en la limpieza, el análisis, el backend y el tablero; y para revisar la ortografía.
