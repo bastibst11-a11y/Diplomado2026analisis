@@ -1,0 +1,6 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1f2933; }
+main { max-width: 900px; margin: auto; padding: 24px; }
+section { background: white; border-radius: 8px; padding: 16px; margin-top: 16px; }
+.tarjetas { display: flex; gap: 16px; flex-wrap: wrap; }
+.tarjetas section { flex: 1; }
+.numero { font-size: 32px; font-weight: bold; margin: 0; }
